@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.xlsx
+*.exe
+build/
+dist/
+*.spec
+.claude/
+master_minds/data/export_*.xlsx
+master_minds/data/template_importacao_*.xlsx
